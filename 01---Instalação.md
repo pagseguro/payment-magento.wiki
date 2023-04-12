@@ -19,7 +19,6 @@ Na pasta do projeto execute:
 
 ```ssh
 composer require pagbank/payment-magento:~100.2
-php bin/magento setup:upgrade
 ```
 </details>
 
@@ -30,7 +29,6 @@ php bin/magento setup:upgrade
 
 ```ssh
 composer require pagbank/payment-magento:~100.1
-php bin/magento setup:upgrade
 ```
 </details>
 
@@ -41,7 +39,6 @@ php bin/magento setup:upgrade
 
 ```ssh
 composer require pagbank/payment-magento:~100.0
-php bin/magento setup:upgrade
 ```
 
 </details>
