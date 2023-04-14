@@ -25,6 +25,8 @@ Para a realização dos testes, você deve usar as seguintes bandeiras:
 
 </details>
 
+### Dúvidas sobre o PIX
+
 <details>
 <summary>
 <i>Qr Code do Pix não reconhecido</i>
