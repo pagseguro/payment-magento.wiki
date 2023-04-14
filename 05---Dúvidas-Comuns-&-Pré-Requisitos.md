@@ -27,10 +27,11 @@ Para a realização dos testes, você deve usar as seguintes bandeiras:
 
 <details>
 <summary>
-<i>Como aprovar um Pagamento por Pix</i>
+<i>Qr Code do Pix não reconhecido</i>
 </summary>
 
-Preciso saber como fica esse fluxo pois teoria o cliente não conseguiria.
+Isso ocorre porque sua conta ainda não tem um chave Pix cadastrada.
+Você precisa [criar uma chave PIX](https://faq.pagseguro.uol.com.br/duvida/como-fazer-um-cadastro-de-chave-pix-no-pagbank/1089#rmcl) em sua conta PagBank e aguardar até 24 horas para habilitar o serviço.
 
 </details>
 
