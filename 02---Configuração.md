@@ -187,9 +187,25 @@ Opções de configuração de uso globais.
 | Instruções | Store View | Informação impressa no Boleto. |
 | Ação de Pagamento | Store View | Define o fluxo do pagamento. |
 
+## Desenvolvedores
+> Lojas -> Vendas -> Formas de Pagamento -> PagBank -> Desenvolvedores
+
+![image](https://user-images.githubusercontent.com/1786389/235672541-9a9ad768-9bf4-4e4f-9a71-916409bde0f5.png)
+
 ### Configuração Básica
 
-Opções comuns de métodos de pagamento.
+Você encontrará informações sobre o perfil da aplicação onde pode definir o método de debug em que ativa a criação de logs dos pagamentos, além de informação da sua conta, e caso esteja em sandbox ainda há a opção de redirecionar a notificação de alteração de status a um novo endpoint.
+#### Visão dos campos
+| Campo | Visão | Descrição |
+| --- | --- | --- |
+| Depurar | Global | Se habilitado, há a criação de logs dos processos do módulo. |
+| Código da Conta | Store View | É o código da sua conta PagBank, esse código é capturado somente após autorizar o aplicativo. |
+| URL de notificação personalizada | Store View | Permite reescrever a url que o PagBank irá notificar a atualização de status. |
+
+
+### Definição de Relacionamento de Atributo
+
+São opções em que define onde localizamos algumas informações requeridas para a conclusão da compra em sua aplicação.
 
 #### Visão dos campos
 | Campo | Visão | Descrição |
