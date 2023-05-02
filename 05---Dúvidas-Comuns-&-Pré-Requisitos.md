@@ -60,7 +60,7 @@ Você precisa [criar uma chave PIX](https://faq.pagseguro.uol.com.br/duvida/como
 
 <details>
 <summary>
-<i>Como definir um limte para o parcelamento.</i>
+<i>Como definir um limite para o parcelamento.</i>
 </summary>
 
 > Acesse a configuração de Formas de Pagamentos -> Configuração do PagBank -> Cartão de Crédito -> Parcelamento e Juros
@@ -74,6 +74,47 @@ Você precisa [criar uma chave PIX](https://faq.pagseguro.uol.com.br/duvida/como
 > :warning: **Atenção**: Após gravar a configuração, o Magento pode solicitar a limpeza do cache.
 
 [Veja os detalhes da configuração aqui](../wiki/02---Configuração#parcelamento-e-juros)
+
+</details>
+
+### Gerenciamento da informações do cliente
+<details>
+<summary>
+<i>Onde é capturado o CPF/CNPJ</i>
+</summary>
+
+Consulte seu desenvolvedor para compreender onde esse atributo é salvo, após isso faça o relacionamento em
+> Acesse a configuração de Formas de Pagamentos -> Configuração do PagBank -> Desenvolvedores -> Configuração de Relacionamento de Atributo
+
+![Imagem ilustrativa da tela de configuração](https://user-images.githubusercontent.com/1786389/227324372-091bbd88-4abe-47b4-845b-8df63fc04f52.png)
+
+- Desmarque a caixa "O CPF/CNPJ será um atributo obtido do"
+- Escolha o perfil da sua loja
+- Clique em "Gravar Configuração"
+
+> :warning: **Atenção**: Se durante o processo de compra o valor por você informado não for identificado ou validado haverá a solicitação ao consumidor para informar o CPF/CNPJ no formulário de pagamento.
+> :warning: **Atenção**: Após gravar a configuração, o Magento pode solicitar a limpeza do cache.
+
+</details>
+
+<details>
+<summary>
+<i>Como desativar o campo CPF/CNPJ no formulário de pagamento</i>
+</summary>
+
+Essa definição é feita em cada método de pagamento, no entanto ela **só será respeitada quando conseguimos capturar o CPF/CNPJ no campo indicado por você na configuração**.
+
+Para definir onde esse valor será capturado siga o processo abaixo.
+
+> Acesse a configuração de Formas de Pagamentos -> Configuração do PagBank -> Desenvolvedores -> Configuração de Relacionamento de Atributo
+
+![Imagem ilustrativa da tela de configuração](https://user-images.githubusercontent.com/1786389/227324372-091bbd88-4abe-47b4-845b-8df63fc04f52.png)
+
+- Desmarque a caixa "O CPF/CNPJ será um atributo obtido do"
+- Escolha o perfil da sua loja
+- Clique em "Gravar Configuração"
+
+> :warning: **Atenção**: Após gravar a configuração, o Magento pode solicitar a limpeza do cache.
 
 </details>
 
