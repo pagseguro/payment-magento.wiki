@@ -118,6 +118,72 @@ Para definir onde esse valor será capturado siga o processo abaixo.
 
 </details>
 
+## Como identificar motivos de erros de pagamento
+
+<details>
+<summary>
+<i>Onde ativar o log</i>
+</summary>
+
+> Acesse a configuração de Formas de Pagamentos -> Configuração do PagBank -> Desenvolvedores
+
+![Imagem ilustrativa da tela de configuração](https://user-images.githubusercontent.com/1786389/227324372-091bbd88-4abe-47b4-845b-8df63fc04f52.png)
+
+- Desmarque a caixa "Utilizar o valor do sistema" do campo Deburar
+- Selecione "Sim"
+- Clique em "Gravar Configuração"
+
+> :warning: **Atenção**: Após gravar a configuração, o Magento pode solicitar a limpeza do cache.
+
+</details>
+
+<details>
+<summary>
+<i>Onde fica o log</i>
+</summary>
+
+O log são gerados no nivel servidor, ele é gerado na pasta var/log no arquivo payment.log
+
+</details>
+
+<details>
+<summary>
+<i>Como ler o log</i>
+</summary>
+
+Essa é a estrutura de um log:
+
+```bash
+[2023-04-27T18:10:07.755814+00:00] main.DEBUG: array (
+  'url' => 'https://sandbox.api.pagseguro.com/orders',
+  'header' => '****',
+  'payload' => '{"metadata":[{"store_id":1}],"reference_id":"000000260","description":"Pagamento do pedido #000000260","amount":{"value":5263,"currency":"BRL"},"customer":{"name":"Bruno Elisei","email":"*** protected ***","tax_id":"*** protected ***","phones":[{"country":55,"area":34,"number":"*** protected ***","type":"MOBILE"}],"address":{"postal_code":"38017190","street":"Rua Doutor Jesu\\u00edno Felic\\u00edssimo","number":"*** protected ***","locality":"Rua Doutor Jesu\\u00edno Felic\\u00edssimo","complement":"Boa Vista","city":"Uberaba","region":"Minas Gerais","region_code":"MG","country":"BRA"}},"items":[{"reference_id":"24-WB04","name":"Push It Messenger Bag","quantity":1,"unit_amount":4500}],"shipping":{"address":{"postal_code":"38017190","street":"Rua Doutor Jesu\\u00edno Felic\\u00edssimo","number":"*** protected ***","locality":"Rua Doutor Jesu\\u00edno Felic\\u00edssimo","complement":"Boa Vista","city":"Uberaba","region":"Minas Gerais","region_code":"MG","country":"BRA"}},"notification_urls":["https:\\/\\/v246-pagseguro.magento.local\\/pagbank\\/notification\\/all\\/"],"charges":[{"amount":{"value":5263,"currency":"BRL"},"payment_method":{"type":"CREDIT_CARD","soft_descriptor":"DemoLocal","capture":true,"installments":"2","card":{"id":"CARD_E3B71BE4-2D08-40E1-8C46-B87F6B3FCDEA","store":false}},"recurring":{"type":"INITIAL"}}]}',
+  'response' => '{"id":"ORDE_4954A463-CEF4-4EED-A899-25DCEDF04B6F","reference_id":"000000260","created_at":"2023-04-27T15:10:05.318-03:00","customer":{"name":"Bruno Elisei","email":"*** protected ***","tax_id":"*** protected ***","phones":[{"type":"MOBILE","country":"55","area":"34","number":"*** protected ***"}]},"items":[{"reference_id":"24-WB04","name":"Push It Messenger Bag","quantity":1,"unit_amount":4500}],"shipping":{"address":{"street":"Rua Doutor Jesu\\u00edno Felic\\u00edssimo","number":"*** protected ***","complement":"Boa Vista","locality":"Rua Doutor Jesu\\u00edno Felic\\u00edssimo","city":"Uberaba","region_code":"MG","country":"BRA","postal_code":"38017190"}},"charges":[{"id":"CHAR_D18FE3B8-10CA-4C59-AD35-6582BD8193B9","status":"PAID","created_at":"2023-04-27T15:10:05.826-03:00","paid_at":"2023-04-27T15:10:06.000-03:00","description":"","amount":{"value":5263,"currency":"BRL","summary":{"total":5263,"paid":5263,"refunded":0}},"payment_response":{"code":"20000","message":"SUCESSO","reference":"032416400102"},"payment_method":{"type":"CREDIT_CARD","installments":2,"capture":true,"card":{"id":"CARD_E3B71BE4-2D08-40E1-8C46-B87F6B3FCDEA","brand":"visa","first_digits":"453962","last_digits":"2097","exp_month":"6","exp_year":"2026","holder":{"name":"Apro"},"store":false},"soft_descriptor":"DemoLocal"},"recurring":{"type":"INITIAL"},"links":[{"rel":"SELF","href":"https:\\/\\/sandbox.api.pagseguro.com\\/charges\\/CHAR_D18FE3B8-10CA-4C59-AD35-6582BD8193B9","media":"application\\/json","type":"GET"},{"rel":"CHARGE.CANCEL","href":"https:\\/\\/sandbox.api.pagseguro.com\\/charges\\/CHAR_D18FE3B8-10CA-4C59-AD35-6582BD8193B9\\/cancel","media":"application\\/json","type":"POST"}]}],"notification_urls":["https:\\/\\/v246-pagseguro.magento.local\\/pagbank\\/notification\\/all\\/"],"links":[{"rel":"SELF","href":"https:\\/\\/sandbox.api.pagseguro.com\\/orders\\/ORDE_4954A463-CEF4-4EED-A899-25DCEDF04B6F","media":"application\\/json","type":"GET"},{"rel":"PAY","href":"https:\\/\\/sandbox.api.pagseguro.com\\/orders\\/ORDE_4954A463-CEF4-4EED-A899-25DCEDF04B6F\\/pay","media":"application\\/json","type":"POST"}]}',
+  'error_msg' => NULL,
+) [] []
+```
+
+Nessa estrutura você irá ver os valores para:
+url
+
+Indica o endpoint da API que estamos consumindo.
+
+
+header
+
+São as informações passadas para a conexão com API. Esse valor é protegido e não será visível.
+
+payload
+
+Aqui é a informação estamos encaminhando ao PagBank. Alguns valores podem estar protegidos.
+
+Response
+
+É a informação retornada pelo PagBank para o nosso processo.
+
+
+</details>
+
 ## Pré-requisitos
 Este módulo possui versões específicas para Adobe ou Magento, que atualmente são suportadas:
 
