@@ -164,19 +164,19 @@ Essa é a estrutura de um log:
 ```
 
 Nessa estrutura você irá ver os valores para:
-## url
+#### url
 Indica o endpoint da API que estamos consumindo.
 
-## header
+#### header
 São as informações passadas para a conexão com API. Esse valor é protegido e não será visível.
 
-## payload
+#### payload
 Aqui é a informação estamos encaminhando ao PagBank. Alguns valores podem estar protegidos.
 
-## response
+#### response
 É a informação retornada pelo PagBank para o nosso processo.
 
-## error_msg
+#### error_msg
 Destaca o erro obtido no processo
 
 
