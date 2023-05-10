@@ -1,6 +1,6 @@
-# Bem-vindo(a) ao PagSeguro! =)
+# Bem-vindo(a) ao PagBank! =)
 
-O PagSeguro é uma empresa do grupo UOL.
+O PagBank é uma empresa do grupo UOL.
 
 Ele é o **pioneiro e líder no mercado brasileiro** de meios de pagamento online, e possui um portfólio completo para o seu negócio.
 
