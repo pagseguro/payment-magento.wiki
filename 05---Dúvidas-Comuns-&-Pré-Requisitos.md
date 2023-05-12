@@ -137,7 +137,7 @@ Para definir onde esse valor será capturado siga o processo abaixo.
 
 </details>
 
-## Como identificar motivos de erros de pagamento
+### Como identificar motivos de erros de pagamento
 
 <details>
 <summary>
@@ -196,7 +196,7 @@ Aqui é a informação estamos encaminhando ao PagBank. Alguns valores podem est
 É a informação retornada pelo PagBank para o nosso processo.
 
 #### error_msg
-Destaca o erro obtido no processo
+Destaca o erro obtido no processo, é a exception da Magento. No response é que deverá ler o erro reportado pela PagBank
 
 
 </details>
