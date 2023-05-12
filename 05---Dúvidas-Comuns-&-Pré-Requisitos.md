@@ -22,7 +22,7 @@ Esse é um módulo gratuito que insere o recurso de recorrência aos pagamentos 
 ### Realização de Testes
 <details>
 <summary>
-<i>Como realizar testes com cartão</i>
+<i>Como realizar testes com cartão?</i>
 </summary>
 
 > :warning: **Atenção**: Você só pode realizar testes no ambiente sandbox.
@@ -48,7 +48,7 @@ Para a realização dos testes, você deve usar as seguintes bandeiras:
 
 <details>
 <summary>
-<i>Qr Code do Pix não reconhecido</i>
+<i>Qr Code do Pix não reconhecido?</i>
 </summary>
 
 Isso ocorre porque sua conta ainda não tem um chave Pix cadastrada.
@@ -60,7 +60,7 @@ Você precisa [criar uma chave PIX](https://faq.pagseguro.uol.com.br/duvida/como
 
 <details>
 <summary>
-<i>Como oferecer parcelamento sem juros</i>
+<i>Como oferecer parcelamento sem juros?</i>
 </summary>
 
 > Acesse a configuração de Formas de Pagamentos -> Configuração do PagBank -> Cartão de Crédito -> Parcelamento e Juros
@@ -79,7 +79,7 @@ Você precisa [criar uma chave PIX](https://faq.pagseguro.uol.com.br/duvida/como
 
 <details>
 <summary>
-<i>Como definir um limite para o parcelamento.</i>
+<i>Como definir um limite para o parcelamento?</i>
 </summary>
 
 > Acesse a configuração de Formas de Pagamentos -> Configuração do PagBank -> Cartão de Crédito -> Parcelamento e Juros
@@ -99,7 +99,7 @@ Você precisa [criar uma chave PIX](https://faq.pagseguro.uol.com.br/duvida/como
 ### Gerenciamento da informações do cliente
 <details>
 <summary>
-<i>Onde é capturado o CPF/CNPJ</i>
+<i>Onde é capturado o CPF/CNPJ?</i>
 </summary>
 
 Consulte seu desenvolvedor para compreender onde esse atributo é salvo, após isso faça o relacionamento em
@@ -118,7 +118,7 @@ Consulte seu desenvolvedor para compreender onde esse atributo é salvo, após i
 
 <details>
 <summary>
-<i>Como desativar o campo CPF/CNPJ no formulário de pagamento</i>
+<i>Como desativar o campo CPF/CNPJ no formulário de pagamento?</i>
 </summary>
 
 Essa definição é feita em cada método de pagamento, no entanto ela **só será respeitada quando conseguimos capturar o CPF/CNPJ no campo indicado por você na configuração**.
@@ -141,7 +141,7 @@ Para definir onde esse valor será capturado siga o processo abaixo.
 
 <details>
 <summary>
-<i>Onde ativar o log</i>
+<i>Onde ativar o log?</i>
 </summary>
 
 > Acesse a configuração de Formas de Pagamentos -> Configuração do PagBank -> Desenvolvedores
@@ -158,7 +158,7 @@ Para definir onde esse valor será capturado siga o processo abaixo.
 
 <details>
 <summary>
-<i>Onde fica o log</i>
+<i>Onde fica o log?</i>
 </summary>
 
 O log são gerados no nivel servidor, ele é gerado na pasta var/log no arquivo payment.log
@@ -167,7 +167,7 @@ O log são gerados no nivel servidor, ele é gerado na pasta var/log no arquivo 
 
 <details>
 <summary>
-<i>Como ler o log</i>
+<i>Como ler o log?</i>
 </summary>
 
 Essa é a estrutura de um log:
