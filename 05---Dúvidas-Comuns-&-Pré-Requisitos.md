@@ -1,5 +1,24 @@
 ## Dúvidas Comuns
 
+### Suporte a Recorrência
+<details>
+<summary>
+<i>O módulo oferece recorrência?</i>
+</summary>
+
+Não, no entanto como padrão de desenvolvimento você pode estender o nosso módulo para aplicar a Flag de Recorrência que possibilita o fluxo de cobranças recorrentes.
+</details>
+
+<details>
+<summary>
+<i>Como implementar a recorrência?</i>
+</summary>
+
+Um bom ponto de partida por ser o módulo [PagBank Flag Recurring Magento](https://github.com/elisei/pagbank-flag-recurring-magento). 
+
+Esse é um módulo gratuito que insere o recurso de recorrência aos pagamentos feitos.
+</details>
+
 ### Realização de Testes
 <details>
 <summary>
