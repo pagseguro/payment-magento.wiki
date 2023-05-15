@@ -127,7 +127,7 @@ Para definir onde esse valor será capturado siga o processo abaixo.
 
 > Acesse a configuração de Formas de Pagamentos -> Configuração do PagBank -> Desenvolvedores -> Configuração de Relacionamento de Atributo
 
-![Imagem ilustrativa da tela de configuração](https://user-images.githubusercontent.com/1786389/227324372-091bbd88-4abe-47b4-845b-8df63fc04f52.png)
+![Imagem ilustrativa da tela de configuração](https://github.com/pagseguro/payment-magento/assets/1786389/2cea0c94-5fdb-4ca8-a216-d682777b0469)
 
 - Desmarque a caixa "O CPF/CNPJ será um atributo obtido do"
 - Escolha o perfil da sua loja
