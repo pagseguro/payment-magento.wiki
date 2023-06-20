@@ -64,7 +64,7 @@ Você pode fazer a cobrança no cartão de crédito em moeda nacional e ainda po
 ### Configuração
 Opções de configuração de uso globais.
 
-### Visão dos Campos
+#### Visão dos Campos
 
 | Campo | Visão | Descrição |
 |-------|-------|-----------|
