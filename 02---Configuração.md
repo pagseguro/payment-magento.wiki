@@ -64,7 +64,7 @@ Você pode fazer a cobrança no cartão de crédito em moeda nacional e ainda po
 ### Configuração
 Opções de configuração de uso globais.
 
-## Visão dos Campos
+### Visão dos Campos
 
 | Campo | Visão | Descrição |
 |-------|-------|-----------|
@@ -74,11 +74,11 @@ Opções de configuração de uso globais.
 | Tipo do Cartão de Crédito | Store View | Define os tipos de cartões aceitos. |
 | Ação de Pagamento | Store View | Define o fluxo do pagamento. Em autorizar o pagamento aguardará sua decisão manual se quer ou não capturar o valor. Em autorizar e capturar o fluxo de captura será automático. |
 
-## Configuração Básica
+### Configuração Básica
 
 Opções comuns de métodos de pagamento.
 
-### Visão dos Campos
+#### Visão dos Campos
 
 | Campo | Visão | Descrição |
 |-------|-------|-----------|
@@ -88,18 +88,18 @@ Opções comuns de métodos de pagamento.
 | Pagamento a partir de Países Específicos | Store View | Seleção de Países que aceita o pagamento com essa forma de pagamento. |
 | Ordenação | Store View | Posição da forma de pagamento no checkout. |
 
-## Captura dos Dados do Pagador
+### Captura dos Dados do Pagador
 
 Defina a captura de dados no formulário de pagamento.
 
-### Visão dos Campos
+#### Visão dos Campos
 
 | Campo | Visão | Descrição |
 |-------|-------|-----------|
 | Capturar CPF ou CNPJ no formulário de pagamento? | Store View | Se habilitado, o formulário de pagamento irá recolher essa informação. |
 | Capturar telefone no formulário de pagamento? | Store View | Se habilitado, o formulário de pagamento irá recolher essa informação. |
 
-## Parcelamento e Juros
+### Parcelamento e Juros
 
 Defina regras para cálculo de parcelamento.
 
@@ -109,7 +109,7 @@ Para configurar o parcelamento, siga as etapas abaixo:
 2. Escolha o Número máximo de parcelas e Número de parcelas sem juros.
 3. Salve.
 
-### Visão dos Campos
+#### Visão dos Campos
 
 | Campo | Visão | Descrição |
 |-------|-------|-----------|
