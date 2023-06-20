@@ -129,7 +129,7 @@ Pix está com P de PagBank: assim como o PagBank, é 100% digital e mais rápido
 
 Opções de configuração de uso globais.
 
-### Visão dos campos
+#### Visão dos campos
 
 | Campo | Visão | Descrição |
 |-------|-------|-----------|
@@ -195,6 +195,7 @@ Opções de configuração de uso globais.
 ### Configuração Básica
 
 Você encontrará informações sobre o perfil da aplicação onde pode definir o método de debug em que ativa a criação de logs dos pagamentos, além de informação da sua conta, e caso esteja em sandbox ainda há a opção de redirecionar a notificação de alteração de status a um novo endpoint.
+
 #### Visão dos campos
 | Campo | Visão | Descrição |
 | --- | --- | --- |
