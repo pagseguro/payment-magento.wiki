@@ -115,6 +115,7 @@ Para configurar o parcelamento, siga as etapas abaixo:
 |-------|-------|-----------|
 | Número máximo de parcelas | Store View | Número máximo de parcelas aceitas. |
 | Número de parcelas sem juros | Store View | Número de parcelas que pretende aceitar sem aplicar juros. |
+| O preço mínimo da parcela | Store View | É o valor mínimo em R$ que a parcela pode ter. |
 
 ## Pix
 
