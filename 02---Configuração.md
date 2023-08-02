@@ -101,7 +101,11 @@ Defina a captura de dados no formulário de pagamento.
 
 ### Parcelamento e Juros
 
-Defina regras para cálculo de parcelamento.
+Defina as regras para cálculo de parcelamento.
+
+> Lojas → Vendas → Formas de Pagamento → PagBank → Cartão de Crédito -> Parcelamento e Juros
+
+![image](https://github.com/pagseguro/payment-magento/assets/1786389/2209689d-dfba-4825-92e7-0ae3deb1a72b)
 
 Para configurar o parcelamento, siga as etapas abaixo:
 
