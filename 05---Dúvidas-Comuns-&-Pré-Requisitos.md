@@ -105,19 +105,19 @@ Você precisa [criar uma chave PIX](https://faq.pagseguro.uol.com.br/duvida/como
 
 Implementamos um cron que roda de segunda à sexta às 7 da manhã:
 
-[Link para crontab.xml no GitHub](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/etc/crontab.xml#L23)
+[Link para o arquivo crontab.xml](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/etc/crontab.xml#L23)
 
 Esse cron busca pedidos definidos com estado "new" ou "payment_review":
 
-[Link para GetStatusUpdate.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Cron/GetStatusUpdate.php#L82-L83)
+[Link para o arquivo GetStatusUpdate.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Cron/GetStatusUpdate.php#L82-L83)
 
 E realiza uma consulta na Pags para verificar o status:
 
-[Link para Update.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Model/Console/Command/Orders/Update.php#L95)
+[Link para o arquivo Update.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Model/Console/Command/Orders/Update.php#L95)
 
 Caso o pedido ainda não esteja definido como "Pago", ele é cancelado:
 
-[Link para Update.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Model/Console/Command/Orders/Update.php#L116-L122)
+[Link para o arquivo Update.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Model/Console/Command/Orders/Update.php#L116-L122)
 
 Portanto, é importante observar se:
 - O pedido feito via boleto está com o estado esperado "new".
@@ -133,19 +133,19 @@ Portanto, é importante observar se:
 
 Implementamos um cron que roda todo dia a cada 5 minutos:
 
-[Link para crontab.xml no GitHub](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/etc/crontab.xml#L20)
+[Link para o arquivo crontab.xml](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/etc/crontab.xml#L20)
 
 Esse cron busca pedidos definidos com estado "new" ou "payment_review":
 
-[Link para GetStatusUpdate.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Cron/GetStatusUpdate.php#L82-L83)
+[Link para o arquivo GetStatusUpdate.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Cron/GetStatusUpdate.php#L82-L83)
 
 E realiza uma consulta na Pags para verificar o status:
 
-[Link para Update.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Model/Console/Command/Orders/Update.php#L95)
+[Link para o arquivo Update.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Model/Console/Command/Orders/Update.php#L95)
 
 Caso o pedido ainda não esteja definido como "Pago", ele é cancelado:
 
-[Link para Update.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Model/Console/Command/Orders/Update.php#L116-L122)
+[Link para o arquivo Update.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Model/Console/Command/Orders/Update.php#L116-L122)
 
 Portanto, é importante observar se:
 - O pedido feito via boleto está com o estado esperado "new".
@@ -162,15 +162,15 @@ Esse processo é automático, no entanto caso a entrega de status (webhook) falh
 
 Nesse processo realizamos a consulta de todos os pedidos de cartão que estejam pendentes as 8 da manhã:
 
-[Link para crontab.xml no GitHub](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/etc/crontab.xml#L17)
+[Link para o arquivo crontab.xml](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/etc/crontab.xml#L17)
 
 Esse cron busca pedidos definidos com estado "new" ou "payment_review":
 
-[Link para GetStatusUpdate.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Cron/GetStatusUpdate.php#L82-L83)
+[Link para o arquivo GetStatusUpdate.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Cron/GetStatusUpdate.php#L82-L83)
 
 E realiza uma consulta na Pags para verificar o status para sincronizar o pedido em sua loja:
 
-[Link para Update.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Model/Console/Command/Orders/Update.php#L95)
+[Link para o arquivo Update.php](https://github.com/pagseguro/payment-magento/blob/Magento%402.4.6/Model/Console/Command/Orders/Update.php#L95)
 
 </details>
 
