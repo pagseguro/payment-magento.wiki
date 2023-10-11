@@ -6,11 +6,11 @@ Ele é o **pioneiro e líder no mercado brasileiro** de meios de pagamento onlin
 
 Para apoiá-lo no uso do nosso módulo, separamos as configurações em tópicos:
 
-1. [Instalação](../wiki/01---Instalação)
-2. [Configuração](../wiki/02---Configuração)
-3. [Gestão de Pedidos](../wiki/03---Gestão-de-Pedidos)
-4. [Serviço de Notificação](../wiki/04---Serviço-de-Notificação)
-5. [Dúvidas Comuns e Pré-Requisitos](../wiki/05---Dúvidas-Comuns-e-Pré-Requisitos)
+1. [Instalação](https://github.com/pagseguro/payment-magento/wiki/01---Instalação)
+2. [Configuração](https://github.com/pagseguro/payment-magento/wiki/02---Configuração)
+3. [Gestão de Pedidos](https://github.com/pagseguro/payment-magento/wiki/03---Gestão-de-Pedidos)
+4. [Serviço de Notificação](https://github.com/pagseguro/payment-magento/wiki/04---Serviço-de-Notificação)
+5. [Dúvidas Comuns e Pré-Requisitos](https://github.com/pagseguro/payment-magento/wiki/05---D%C3%BAvidas-Comuns-&-Pr%C3%A9-Requisitos)
 
 
 ## Recursos
