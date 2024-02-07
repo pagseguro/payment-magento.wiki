@@ -1,6 +1,6 @@
 ## Dúvidas Comuns
 
-### Suporte a Serviços externos de Analise de Risco
+### Suporte a Serviços externos de Análise de Risco
 <details>
 <summary>
 <i>Posso integrar o módulo com a Clear Sales?</i>
