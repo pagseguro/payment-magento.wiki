@@ -3,10 +3,10 @@
 ### Suporte a Serviços externos de Análise de Risco
 <details>
 <summary>
-<i>Posso integrar o módulo com a Clear Sales?</i>
+<i>Posso integrar o módulo com a Clear Sale?</i>
 </summary>
 
-Sim, você pode usar serviços externos como a Clear Sales para analisar suas transações.
+Sim, você pode usar serviços externos como a Clear Sale para analisar suas transações.
 </details>
 
 <details>
@@ -14,7 +14,7 @@ Sim, você pode usar serviços externos como a Clear Sales para analisar suas tr
 <i>Como configurar o uso com esses serviços?</i>
 </summary>
 
-O primeiro passo é definir em nosso módulo o comportamente de apenas "Autorizar" o pedido e não a "Autorização e Captura" como é definido por padrão.
+O primeiro passo é definir em nosso módulo o comportamento de apenas "Autorizar" o pedido e não a "Autorização e Captura" como é definido por padrão.
 
 Para isso acesse:
 
