@@ -1,5 +1,48 @@
 ## Dúvidas Comuns
 
+### Suporte a Serviços externos de Analise de Risco
+<details>
+<summary>
+<i>Posso integrar o módulo com a Clear Sales?</i>
+</summary>
+
+Sim, você pode usar serviços externos como a Clear Sales para analisar suas transações.
+</details>
+
+<details>
+<summary>
+<i>Como configurar o uso com esses serviços?</i>
+</summary>
+
+O primeiro passo é definir em nosso módulo o comportamente de apenas "Autorizar" o pedido e não a "Autorização e Captura" como é definido por padrão.
+
+Para isso acesse:
+
+> Lojas → Vendas → Formas de Pagamento → PagBank → Cartão de Crédito
+
+![image](https://user-images.githubusercontent.com/1786389/227229064-766cb5e0-a5a7-48ab-a169-da9c190af274.png)
+
+Desmarque a opção destacada:
+![image](https://github.com/pagseguro/payment-magento/assets/1786389/3afd12fb-36ee-4f45-a1df-b57078fdb596)
+
+E defina com "Autorizar", salve.
+
+</details>
+
+<details>
+<summary>
+<i>Como automatizar o fluxo de captura e negação?</i>
+</summary>
+
+Se você quer utilizar a resposta da Clear Sales para definir entre capturar ou negar o pagamento, você irá precisar de um módulo adcional.
+
+Esse módulo é gratuito e faça essa ação:
+
+https://github.com/elisei/pagbank-and-clearsales
+
+Lembre-se de definir no módulo da Clear Sales para não realizar as ações de Cancelamento ou Captura pois essas ações serão realizadas por esse novo módulo.
+</details>
+
 ### Suporte a Recorrência
 <details>
 <summary>
