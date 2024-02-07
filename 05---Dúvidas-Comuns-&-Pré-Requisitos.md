@@ -34,13 +34,13 @@ E defina com "Autorizar", salve.
 <i>Como automatizar o fluxo de captura e negação?</i>
 </summary>
 
-Se você quer utilizar a resposta da Clear Sales para definir entre capturar ou negar o pagamento, você irá precisar de um módulo adcional.
+Se você quer utilizar a resposta da Clear Sale para definir entre capturar ou negar o pagamento, você irá precisar de um módulo adcional.
 
 Esse módulo é gratuito e faça essa ação:
 
 https://github.com/elisei/pagbank-and-clearsales
 
-Lembre-se de definir no módulo da Clear Sales para não realizar as ações de Cancelamento ou Captura pois essas ações serão realizadas por esse novo módulo.
+Lembre-se de definir no módulo da Clear Sale para não realizar as ações de Cancelamento ou Captura pois essas ações serão realizadas por esse novo módulo.
 </details>
 
 ### Suporte a Recorrência
