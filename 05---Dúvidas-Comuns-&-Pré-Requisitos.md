@@ -40,7 +40,7 @@ Esse módulo é gratuito e faça essa ação:
 
 https://github.com/elisei/pagbank-and-clearsales
 
-Lembre-se de definir no módulo da Clear Sale para não realizar as ações de Cancelamento ou Captura pois essas ações serão realizadas por esse novo módulo.
+**:warning: Atenção, lembre-se de definir no módulo da Clear Sale para não realizar as ações de Cancelamento ou Captura pois essas ações serão realizadas por esse novo módulo.**
 </details>
 
 ### Suporte a Recorrência
