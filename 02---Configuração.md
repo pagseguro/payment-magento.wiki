@@ -169,6 +169,53 @@ Defina a captura de dados no formulário de pagamento.
 | Capturar CPF ou CNPJ no formulário de pagamento? | Store View | Se habilitado, o formulário de pagamento irá recolher essa informação. |
 | Capturar telefone no formulário de pagamento? | Store View | Se habilitado, o formulário de pagamento irá recolher essa informação. |
 
+## Pagar com PagBank
+
+O botão de pagamento que deixa você um passo à frente da concorrência!
+
+> Lojas → Vendas → Formas de Pagamento → PagBank → Pagar com PagBank
+
+![image do PagBank](https://github.com/pagseguro/payment-magento/assets/1786389/40f295c8-65a0-473e-9c15-1945cee6d661)
+
+
+### Configuração
+
+Opções de configuração de uso globais.
+
+#### Visão dos campos
+
+| Campo | Visão | Descrição |
+|-------|-------|-----------|
+| Habilitado | Store View | Define se deseja habilitar ou não o método. |
+| Título | Store View | Nome da forma de pagamento. |
+| Instrução durante checkout | Store View | Orientação de como o cliente deve fazer o pagamento. Atenção: o valor %1 será substituído pelo prazo de pagamento. |
+| Ação de Pagamento | Store View | Define o fluxo do pagamento. |
+
+### Configuração Básica
+
+Opções comuns de métodos de pagamento.
+
+#### Visão dos campos
+
+| Campo | Visão | Descrição |
+|-------|-------|-----------|
+| Total mínimo do pedido | Store View | Valor mínimo de pagamento. Abaixo desse valor, o método não será exibido. |
+| Total máximo do pedido | Store View | Valor máximo de pagamento. Acima desse valor, o método não será exibido. |
+| Pagamento de Países Aceitos | Store View | Opção de restrição entre "Todos os países permitidos" ou "Países específicos". |
+| Pagamento a partir de Países Específicos | Store View | Seleção de países que aceitam o pagamento com esse método de pagamento. |
+| Ordenação | Store View | Posição da forma de pagamento no checkout. |
+
+### Captura dos Dados do Pagador
+
+Defina a captura de dados no formulário de pagamento.
+
+#### Visão dos campos
+
+| Campo | Visão | Descrição |
+|-------|-------|-----------|
+| Capturar CPF ou CNPJ no formulário de pagamento? | Store View | Se habilitado, o formulário de pagamento irá recolher essa informação. |
+| Capturar telefone no formulário de pagamento? | Store View | Se habilitado, o formulário de pagamento irá recolher essa informação. |
+
 ## Boleto Bancário
 
 Uma cobrança cadastrada e autenticada pelo PagBank.
