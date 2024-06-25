@@ -333,15 +333,17 @@ Destaca o erro obtido no processo, é a exception da Magento. No response é que
 
 No PagBank, o cliente só atinge a página de sucesso se a transação com o cartão de crédito for aprovada pelo banco. Sendo assim, são esperados três estados possíveis:
 
-"new": Quando o serviço de notificação (Callback/Webhook) ainda não notificou a aplicação.
-"payment_review": Estado opcional definido quando a loja utiliza o comportamento de apenas "Autorizar" o pagamento.
-"processing": Estado final de atuação do PagBank sobre esse pedido.
+- "new": Quando o serviço de notificação (Callback/Webhook) ainda não notificou a aplicação.
+- "payment_review": Estado opcional definido quando a loja utiliza o comportamento de apenas "Autorizar" o pagamento.
+- "processing": Estado final de atuação do PagBank sobre esse pedido.
+
 Portanto, se a sua loja opera no perfil de [Ação de Pagamento](https://github.com/pagseguro/payment-magento/wiki/02---Configura%C3%A7%C3%A3o#configura%C3%A7%C3%A3o-b%C3%A1sica:~:text=de%20cart%C3%B5es%20aceitos.-,A%C3%A7%C3%A3o%20de%20Pagamento,-Store%20View) no modo "Autorizar", na página de sucesso o pedido pode aparecer como:
 
-"new" ou "payment_review": Em ambos os casos, essa é uma transação de sucesso onde o banco já autorizou o pagamento. Apenas a sua decisão interna pode negar esse pedido no futuro.
+- "new" ou "payment_review": Em ambos os casos, essa é uma transação de sucesso onde o banco já autorizou o pagamento. Apenas a sua decisão interna pode negar esse pedido no futuro.
+
 Já se o perfil for "Autorizar e Capturar", na página de sucesso os estados podem ser:
 
-"new" ou "processing": Em ambos os casos, essa também é uma transação de sucesso.
+- "new" ou "processing": Em ambos os casos, essa também é uma transação de sucesso.
 </details>
 
 <details>
@@ -351,8 +353,8 @@ Já se o perfil for "Autorizar e Capturar", na página de sucesso os estados pod
 
 Apenas transações geradas com sucesso são encaminhadas para a página de sucesso, e o estado pode ser:
 
-"new": Quando o serviço de notificação (Callback/Webhook) ainda não notificou a aplicação.
-"payment_review": Quando a notificação foi recebida e já processada, indicando que aguarda a conclusão do pagamento pelo consumidor.</details>
+- "new": Quando o serviço de notificação (Callback/Webhook) ainda não notificou a aplicação.
+- "payment_review": Quando a notificação foi recebida e já processada, indicando que aguarda a conclusão do pagamento pelo consumidor.</details>
 
 ## Pré-requisitos
 Este módulo possui versões específicas para Adobe ou Magento, que atualmente são suportadas:
