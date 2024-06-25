@@ -344,6 +344,32 @@ Portanto, se a sua loja opera no perfil de [Ação de Pagamento](https://github.
 Já se o perfil for "Autorizar e Capturar", na página de sucesso os estados podem ser:
 
 - "new" ou "processing": Em ambos os casos, essa também é uma transação de sucesso.
+
+```mermaid
+graph TD
+    A{Checkout}
+    
+    A --> B{Pagamento com Cartão de Crédito}
+    B --> C(Autorizado)
+    B --> E(Negado/Canceled)
+    E --> |Tela de Checkout|F[Informa o motivo da negação]
+    
+    C --> G{Ação de Pagamento}
+    G --> H[Autorizar]
+    G --> I[Autorizar e Capturar]
+    
+    H --> J{Serviço de Notificação}
+    J --> K[Notificação Recebida?]
+    K --> |Não|L(State New)
+    K --> |Sim|M[Processamento Interno]
+    M --> N(State Payment Review)
+    
+    I --> O{Serviço de Notificação}
+    O --> P[Notificação Recebida?]
+    P --> |Não|Q(State New)
+    P --> |Sim|R(State Processing)
+```
+
 </details>
 
 <details>
@@ -354,7 +380,24 @@ Já se o perfil for "Autorizar e Capturar", na página de sucesso os estados pod
 Apenas transações geradas com sucesso são encaminhadas para a página de sucesso, e o estado pode ser:
 
 - "new": Quando o serviço de notificação (Callback/Webhook) ainda não notificou a aplicação.
-- "payment_review": Quando a notificação foi recebida e já processada, indicando que aguarda a conclusão do pagamento pelo consumidor.</details>
+- "payment_review": Quando a notificação foi recebida e já processada, indicando que aguarda a conclusão do pagamento pelo consumidor.
+
+```mermaid
+graph TD
+    A{Checkout}
+    
+    A --> S{Pagamento com Métodos Externos}
+    S --> T(Gerado com Sucesso)
+    S --> U(Falha)
+    U --> |Tela de Checkout|V[Informa o motivo da falha]
+    
+    T --> W{Serviço de Notificação}
+    W --> X[Notificação Recebida?]
+    X --> |Não|Y(State New)
+    X --> |Sim|Z(State Payment Review)
+```
+
+</details>
 
 ## Pré-requisitos
 Este módulo possui versões específicas para Adobe ou Magento, que atualmente são suportadas:
