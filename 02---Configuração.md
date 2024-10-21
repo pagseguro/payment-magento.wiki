@@ -121,6 +121,39 @@ Para configurar o parcelamento, siga as etapas abaixo:
 | Número de parcelas sem juros | Store View | Número de parcelas que pretende aceitar sem aplicar juros. |
 | O preço mínimo da parcela | Store View | É o valor mínimo em R$ que a parcela pode ter. |
 
+
+### Configuração 3D Secure e Cartão de Débito
+> Lojas → Vendas → Formas de Pagamento → PagBank → Cartão de Crédito → 3D Secure
+
+![image](https://github.com/user-attachments/assets/21057169-8f99-4392-bb32-599ae0c11d04)
+
+### Configuração
+
+Define características do método.
+
+#### Visão dos Campos
+
+| Campo | Visão | Descrição |
+|-------|-------|-----------|
+| Habilitado | Store View | Define se ativa ou não o recurso de 3DS. |
+| Habilitar cartão de débito | Store View | Define se aceita ou não pagamentos com cartão de débito. |
+| Rejeitar pagamentos não autenticados | Store View | Define se caso o usuário não realizar a autenticação, você irá ou não aceitar esse pagamento. |
+| Instrução antes do desafio | Store View | Orientação dada ao consumidor antes de encaminhamento ao serviço de autenticação de seu banco. |
+
+### Regras de ativação
+
+Define quando o processo de autenticação será solicitado ao consumidor.
+
+#### Visão dos Campos
+
+| Campo | Visão | Descrição |
+|-------|-------|-----------|
+| Ativar após número de tentativas falhas | Store View | Define após quantas tentativas será solicitada a autenticação. |
+| Ativar após valor do pedido exceder | Store View | Define o valor de compra que irá solicitar a autenticação. |
+| Se o pedido contiver o SKU | Store View | Define a ativação da autenticação caso o SKU(s) estiver presente no carrinho. |
+
+
+
 ## Pix
 
 Pix está com P de PagBank: assim como o PagBank, é 100% digital e mais rápido que os tradicionais TEDs ou DOCs.
