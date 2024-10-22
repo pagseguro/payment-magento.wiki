@@ -82,13 +82,13 @@ bin/magento setup:di:compile
 #### Por ssh
 
 ```sh
-git clone git@github.com:pagbank/payment-magento.git app/code/PagBank/PaymentMagento
+git clone git@github.com:pagseguro/payment-magento.git app/code/PagBank/PaymentMagento
 ```
 
 #### Por http
 
 ```sh
-git clone https://github.com/pagbank/payment-magento.git app/code/PagBank/PaymentMagento
+git clone https://github.com/pagseguro/payment-magento.git app/code/PagBank/PaymentMagento
 ```
 
 2. Para registrar o módulo, execute os seguintes comandos:
