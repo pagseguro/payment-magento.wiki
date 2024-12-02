@@ -8,12 +8,12 @@ Em novas versões é possível utilizar o PagBank com taxas especiais, já pré-
 <summary>
 <i>Como configurar APP's com taxas especiais</i>
 </summary>
+> :warning: **Atenção**: Você só já autorizou algum APP, precisa desautorizar primeiro o módulo, clicando no botão.
 
 Acesse
 > Lojas → Vendas → Formas de Pagamento → PagBank → Credenciais
 ![image](https://github.com/user-attachments/assets/8b3d0a4c-b9f2-4faa-931a-850af8b272d3)
 
-> :warning: **Atenção**: Você só já autorizou algum APP, precisa desautorizar primeiro o módulo, clicando no botão.
 
 Escolha o tipo de recebimento desejado e então, salve.
 
