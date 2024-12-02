@@ -8,6 +8,7 @@ Em novas versões é possível utilizar o PagBank com taxas especiais, já pré-
 <summary>
 <i>Como configurar APP's com taxas especiais</i>
 </summary>
+
 > :warning: **Atenção**: Você só já autorizou algum APP, precisa desautorizar primeiro o módulo, clicando no botão.
 
 Acesse
