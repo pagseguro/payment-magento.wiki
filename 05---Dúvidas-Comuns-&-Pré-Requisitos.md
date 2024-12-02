@@ -1,5 +1,27 @@
 ## Dúvidas Comuns
 
+### Taxas Promocionais
+
+Em novas versões é possível utilizar o PagBank com taxas especiais, já pré-definidas.
+
+<details>
+<summary>
+<i>Como configurar APP's com taxas especiais</i>
+</summary>
+
+Acesse
+> Lojas → Vendas → Formas de Pagamento → PagBank → Credenciais
+![image](https://github.com/user-attachments/assets/8b3d0a4c-b9f2-4faa-931a-850af8b272d3)
+
+> :warning: **Atenção**: Você só já autorizou algum APP, precisa desautorizar primeiro o módulo, clicando no botão.
+
+Escolha o tipo de recebimento desejado e então, salve.
+Após salvar, você deve fazer a nova autorização, para isso basta seguir a nossa documentação: https://github.com/pagseguro/payment-magento/wiki/02---Configura%C3%A7%C3%A3o#credenciais
+
+
+</details>
+
+
 ### Suporte a Serviços externos de Análise de Risco
 <details>
 <summary>
