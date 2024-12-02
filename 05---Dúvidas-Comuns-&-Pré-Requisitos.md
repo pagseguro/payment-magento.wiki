@@ -16,11 +16,10 @@ Acesse
 > :warning: **Atenção**: Você só já autorizou algum APP, precisa desautorizar primeiro o módulo, clicando no botão.
 
 Escolha o tipo de recebimento desejado e então, salve.
+
 Após salvar, você deve fazer a nova autorização, para isso basta seguir a nossa documentação: https://github.com/pagseguro/payment-magento/wiki/02---Configura%C3%A7%C3%A3o#credenciais
 
-
 </details>
-
 
 ### Suporte a Serviços externos de Análise de Risco
 <details>
