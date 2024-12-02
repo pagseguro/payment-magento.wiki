@@ -31,13 +31,17 @@ Defina a relação entre sua loja e nosso aplicativo.
 
 > Lojas → Vendas → Formas de Pagamento → PagBank → Credenciais
 
-![image](https://user-images.githubusercontent.com/1786389/227224701-d67d95ca-569e-43c0-b7d4-68d7b546cb3b.png)
+![Visão das Credenciais](https://github.com/user-attachments/assets/c7a9e7d1-73a1-4c32-a668-cba353f84e5d)
 
 ### Etapas
 1. Insira um nome para sua loja
 2. Escolha o ambiente
 3. Salve a configuração
-4. Clique no botão para autorizar, conforme detalhado
+4. Escolha o tipo de recebimento desejado¹
+5. Salve a configuração¹
+6. Clique no botão para autorizar, conforme detalhado
+
+¹ - Essa etapa é opcional faça esse passo apenas se desejar usar as taxas promocionais.
 
 ![image](https://user-images.githubusercontent.com/1786389/227524896-43a5b72e-556b-4178-a42c-23caf1f40f61.png)
 
