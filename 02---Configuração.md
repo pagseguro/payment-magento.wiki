@@ -155,7 +155,7 @@ Define quando o processo de autenticação será solicitado ao consumidor.
 | Ativar após número de tentativas falhas | Store View | Define após quantas tentativas será solicitada a autenticação. |
 | Ativar após valor do pedido exceder | Store View | Define o valor de compra que irá solicitar a autenticação. |
 | Se o pedido contiver o SKU | Store View | Define a ativação da autenticação caso o SKU(s) estiver presente no carrinho. |
-
+| Se o cliente tem pedido cancelado nos últimos | Store View | Define a ativação da autenticação caso o cliente tenha outros pedidos cancelados no prazo definido. |
 
 
 ## Pix
