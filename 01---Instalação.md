@@ -14,6 +14,16 @@ Na pasta do projeto execute:
 
 <details>
 <summary>
+<i>Para Magento 2.4.6+ em php8.4</i>
+</summary>
+
+```ssh
+composer require pagbank/payment-magento:~100.3
+```
+</details>
+
+<details>
+<summary>
 <i>Para Magento 2.4.6+</i>
 </summary>
 
