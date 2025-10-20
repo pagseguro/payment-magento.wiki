@@ -157,6 +157,9 @@ Define quando o processo de autenticação será solicitado ao consumidor.
 | Se o pedido contiver o SKU | Store View | Define a ativação da autenticação caso o SKU(s) estiver presente no carrinho. |
 | Se o cliente tem pedido cancelado nos últimos | Store View | Define a ativação da autenticação caso o cliente tenha outros pedidos cancelados no prazo definido. |
 
+## Pague com 2 cartões
+
+A configuração, embora independente, é igual ao do método de cartão de crédito.
 
 ## Pix
 
