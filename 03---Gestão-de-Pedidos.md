@@ -27,6 +27,43 @@ graph TD
     X --> |Tela de Checkout|J[Informa o motivo da negação]
 ```
 
+### Pagamento com 2 Cartões de Crédito
+
+O fluxo de pagamento com 2 cartões segue os mesmos **states** do pagamento com cartão de crédito único, porém com etapas adicionais durante o checkout.
+
+#### Fluxograma durante o Checkout
+```mermaid
+graph TD
+    A{Checkout}
+    A --> B[Criação do pedido no PagBank]
+    B --> C[Primeira tentativa de pagamento]
+    C --> |Autorizar apenas|D{Primeiro pagamento aprovado?}
+    D --> |Sim|E[Segunda tentativa de pagamento]
+    D --> |Não|X[Negado/Canceled]
+    E --> |Flag conforme configuração|F{Segundo pagamento aprovado?}
+    F --> |Sim|G{Configuração: Autorizar e Capturar?}
+    G --> |Sim|H[Captura primeiro pagamento]
+    G --> |Não|I[Mantém primeira autorização]
+    H --> J[Pedido Aceito - State New]
+    I --> J
+    F --> |Não|K[Anula primeira autorização]
+    K --> X
+    X --> |Tela de Checkout|L[Informa o motivo da negação]
+```
+
+#### Detalhes do Processo
+
+1. **Criação do pedido no PagBank**
+2. **Primeira tentativa de pagamento**: sempre com flag de "apenas autorizar"
+3. **Segunda tentativa de pagamento**: flag conforme configuração do administrador (Autorizar ou Autorizar e Capturar)
+4. **Aprovação do segundo pagamento**:
+   - Se configuração for "Autorizar e Capturar": captura o primeiro pagamento
+   - Se configuração for "Autorizar": mantém ambas autorizações
+5. **Falha do segundo pagamento**: anula a primeira autorização
+
+Após conclusão bem-sucedida, o fluxo segue o comportamento padrão de cartão de crédito conforme descrito na seção "Fluxograma dos serviços de Notificações".
+
+
 #### Fluxograma dos serviços de Notificações
 
 ```mermaid
