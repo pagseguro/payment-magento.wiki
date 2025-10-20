@@ -22,15 +22,6 @@ composer require pagbank/payment-magento:~101.1
 ```
 </details>
 
-<summary>
-<i>Para Magento 2.4.0 até  Magento 2.4.5</i>
-</summary>
-
-```ssh
-composer require pagbank/payment-magento:~100.1
-```
-</details>
-
 Após a instalação pelo Composer, execute os seguintes comandos:
 
 ```sh
