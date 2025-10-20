@@ -14,25 +14,14 @@ Na pasta do projeto execute:
 
 <details>
 <summary>
-<i>Para Magento 2.4.6+ em php8.4</i>
+<i>Para Magento 2.4.5+</i>
 </summary>
 
 ```ssh
-composer require pagbank/payment-magento:~100.3
+composer require pagbank/payment-magento:~101.1
 ```
 </details>
 
-<details>
-<summary>
-<i>Para Magento 2.4.6+</i>
-</summary>
-
-```ssh
-composer require pagbank/payment-magento:~100.2
-```
-</details>
-
-<details>
 <summary>
 <i>Para Magento 2.4.0 até  Magento 2.4.5</i>
 </summary>
@@ -40,17 +29,6 @@ composer require pagbank/payment-magento:~100.2
 ```ssh
 composer require pagbank/payment-magento:~100.1
 ```
-</details>
-
-<details>
-<summary>
-<i>Para Magento 2.3.x</i>
-</summary>
-
-```ssh
-composer require pagbank/payment-magento:~100.0
-```
-
 </details>
 
 Após a instalação pelo Composer, execute os seguintes comandos:
@@ -70,9 +48,7 @@ app/code/PagBank/PaymentMagento
 
 2. Faça o download de acordo com a versão usada:
 
-- [Magento 2.4.6+](https://github.com/pagbank/payment-magento/archive/refs/heads/Magento@2.4.6.zip)
-- [Magento 2.4.0 até Magento 2.4.5](https://github.com/pagbank/payment-magento/archive/refs/heads/Magento@2.4.0-2.4.5.zip)
-- [Magento 2.3.x](https://github.com/pagbank/payment-magento/archive/refs/heads/Magento@2.3.zip) 
+- [Magento 2.4.5+](https://github.com/pagbank/payment-magento/archive/refs/heads/Magento@2.4.6.zip)
 
 Descompacte o arquivo recebido.
 
