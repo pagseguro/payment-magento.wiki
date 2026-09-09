@@ -428,8 +428,7 @@ Este módulo possui versões específicas para Adobe ou Magento, que atualmente 
 
 - Versões 2.4.6
 - Versões 2.4.0 até 2.4.5
-- Versões 2.3.x
 
-Recomendamos também a leitura do [ciclo de suporte](/pagbank/payment-magento/SECURITY.md).
+Recomendamos também a leitura do [ciclo de suporte](https://github.com/pagseguro/payment-magento/blob/fix-cnpj/SECURITY.md).
 
 Por favor, consulte a seção de instalação para escolher a versão adequada.
